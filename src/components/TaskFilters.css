@@ -1,6 +1,6 @@
 
 .task-filters {
-  width: 70%;
+  width: 75%;
   margin: 0 auto;
   padding: 20px 40px;
 }
@@ -43,13 +43,43 @@
   color: #FFFFFF;
 }
 
+@media (max-width: 1024px) {
+  .task-filters {
+    width: 85%;
+  }
+}
+
 @media (max-width: 768px) {
   .task-filters {
     width: 100%;
-    padding: 20px;
+    padding: 12px 20px;
+  }
+
+  .task-filters h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
   }
 
   .filter-buttons {
     flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .task-filters {
+    padding: 8px 16px;
+  }
+
+  .task-filters h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 13px;
+    flex: 1 1 auto;
+    text-align: center;
   }
 }

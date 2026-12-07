@@ -60,6 +60,60 @@ function TasksList() {
             Delete
           </button>
         </div>
+
+        <div className="task-item completed">
+          <input type="checkbox" defaultChecked />
+          <p>Set up Vite project structure</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
+
+        <div className="task-item">
+          <input type="checkbox" />
+          <p>Learn React state and hooks</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
+
+        <div className="task-item completed">
+          <input type="checkbox" defaultChecked />
+          <p>Design responsive dashboard layout</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
+
+        <div className="task-item">
+          <input type="checkbox" />
+          <p>Implement task filtering logic</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
+
+        <div className="task-item completed">
+          <input type="checkbox" defaultChecked />
+          <p>Style interactive checkboxes</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
+
+        <div className="task-item">
+          <input type="checkbox" />
+          <p>Add pagination for task list</p>
+          <button type="button" className="delete-btn">
+            <span className="delete-icon">&#128465;</span>
+            Delete
+          </button>
+        </div>
       </div>
     </section>
   );
