@@ -1,0 +1,54 @@
+
+.header {
+  background-color: #000000;
+  padding: 24px 40px;
+  color: #FFFFFF;
+}
+
+.header-brand h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.brand-highlight {
+  color: #168BFF;
+}
+
+.header-tagline {
+  font-size: 14px;
+  color: #FFFFFF;
+  margin: 5px 0 0;
+  letter-spacing: 0.3px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-logo {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.header-brand h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.brand-highlight {
+  color: #168BFF;
+}
+
+.header-tagline {
+  font-size: 14px;
+  color: #FFFFFF;
+  margin: 5px 0 0;
+}
+
