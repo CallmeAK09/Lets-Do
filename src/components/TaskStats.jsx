@@ -5,8 +5,8 @@ function TaskStats() {
   return (
     <section className="task-stats">
 
-      <h1 className="stats-heading">My Tasks</h1>
-      
+      <h1 className="stats-heading">My Stats</h1>
+
       <div className="stat-card">
         <h2>12</h2>
         <p>Total Tasks</p>
