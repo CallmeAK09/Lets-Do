@@ -1,0 +1,55 @@
+
+.task-filters {
+  width: 70%;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+.task-filters h2 {
+  color: #FFFFFF;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.filter-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-btn {
+  padding: 10px 18px;
+  background-color: #192A43;
+  border: 1px solid #243B60;
+  border-radius: 8px;
+  color: #AAB6C9;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn span {
+  margin-left: 4px;
+}
+
+.filter-btn:hover {
+  border-color: #168BFF;
+  color: #FFFFFF;
+}
+
+.filter-btn.active {
+  background-color: #168BFF;
+  border-color: #168BFF;
+  color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .task-filters {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .filter-buttons {
+    flex-wrap: wrap;
+  }
+}
