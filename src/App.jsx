@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import TaskStats from "./components/TaskStats";
+import NewTask from "./components/NewTask";
 
 function App() {
   return (
@@ -7,6 +8,7 @@ function App() {
       <Header />
       <main>
         <TaskStats />
+        <NewTask />
       </main>
     </>
   );
