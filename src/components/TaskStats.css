@@ -1,0 +1,48 @@
+.task-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px 40px;
+}
+
+.stats-heading {
+  grid-column: 1 / -1;
+  color: #FFFFFF;
+  font-size: 32px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+}
+
+.stat-card {
+  background-color: #192A43;
+  border: 1px solid #168BFF;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  border: 3px solid #168BFF;
+  transform: translateY(-3px);
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.stat-card:nth-child(3) h2 {
+  color: #168BFF;
+}
+
+.stat-card:nth-child(4) h2 {
+  color: #16C765;
+}
+
+.stat-card p {
+  font-size: 14px;
+  color: #AAB6C9;
+}
