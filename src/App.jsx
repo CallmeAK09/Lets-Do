@@ -1,17 +1,20 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import Header from "./components/Header";
 import TaskStats from "./components/TaskStats";
 import NewTask from "./components/NewTask";
 import TaskFilters from "./components/TaskFilters";
 import TasksList from "./components/TasksList";
+import Pagination from "./components/Pagination";
 
 import "./App.css";
 
 function App() {
   const [tasks, setTasks] = useState([]);
   const [filter, setFilter] = useState("all");
+  const [currentPage, setCurrentPage] = useState(1);
+  const tasksPerPage = 5;
 
   const addTask = (title) => {
     const newTask = {
@@ -63,6 +66,23 @@ function App() {
     );
   }
 
+  const totalPages = Math.ceil(
+    filteredTasks.length / tasksPerPage
+  );
+
+  const startIndex = (currentPage - 1) * tasksPerPage;
+
+  const paginatedTasks = filteredTasks.slice(
+    startIndex,
+    startIndex + tasksPerPage
+  );
+
+  useEffect(() => {
+    if (currentPage > totalPages && totalPages > 0) {
+      setCurrentPage(totalPages);
+    }
+  }, [currentPage, totalPages]);
+
   return (
     <>
       <Header />
@@ -78,14 +98,23 @@ function App() {
 
         <TaskFilters
           filter={filter}
-          setFilter={setFilter}
+          setFilter={(newFilter) => {
+            setFilter(newFilter);
+            setCurrentPage(1);
+          }}
         />
 
         <TasksList
-          tasks={filteredTasks}
+          tasks={paginatedTasks}
           filter={filter}
           toggleTask={toggleTask}
           deleteTask={deleteTask}
+        />
+
+        <Pagination
+          currentPage={currentPage}
+          totalPages={totalPages}
+          setCurrentPage={setCurrentPage}
         />
       </main>
     </>
