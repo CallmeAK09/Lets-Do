@@ -1,18 +1,22 @@
+
+import { useState } from "react";
+
 import Header from "./components/Header";
 import TaskStats from "./components/TaskStats";
 import NewTask from "./components/NewTask";
 import TaskFilters from "./components/TaskFilters";
 import TasksList from "./components/TasksList";
+
 import "./App.css";
-import { useState } from "react";
 
 function App() {
   const [tasks, setTasks] = useState([]);
+  const [filter, setFilter] = useState("all");
 
   const addTask = (title) => {
     const newTask = {
       id: crypto.randomUUID(),
-      title: title,
+      title,
       completed: false,
     };
 
@@ -45,6 +49,20 @@ function App() {
     (task) => task.completed
   ).length;
 
+  let filteredTasks = tasks;
+
+  if (filter === "active") {
+    filteredTasks = tasks.filter(
+      (task) => !task.completed
+    );
+  }
+
+  if (filter === "completed") {
+    filteredTasks = tasks.filter(
+      (task) => task.completed
+    );
+  }
+
   return (
     <>
       <Header />
@@ -55,10 +73,16 @@ function App() {
           activeTasks={activeTasks}
           completedTasks={completedTasks}
         />
+
         <NewTask addTask={addTask} />
-        <TaskFilters />
+
+        <TaskFilters
+          filter={filter}
+          setFilter={setFilter}
+        />
+
         <TasksList
-          tasks={tasks}
+          tasks={filteredTasks}
           toggleTask={toggleTask}
           deleteTask={deleteTask}
         />
