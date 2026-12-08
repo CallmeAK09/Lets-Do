@@ -35,15 +35,33 @@ function App() {
     );
   };
 
+  const totalTasks = tasks.length;
+
+  const activeTasks = tasks.filter(
+    (task) => !task.completed
+  ).length;
+
+  const completedTasks = tasks.filter(
+    (task) => task.completed
+  ).length;
+
   return (
     <>
       <Header />
 
       <main className="dashboard">
-        <TaskStats tasks={tasks} />
+        <TaskStats
+          totalTasks={totalTasks}
+          activeTasks={activeTasks}
+          completedTasks={completedTasks}
+        />
         <NewTask addTask={addTask} />
         <TaskFilters />
-        <TasksList tasks={tasks} toggleTask={toggleTask} deleteTask={deleteTask} />
+        <TasksList
+          tasks={tasks}
+          toggleTask={toggleTask}
+          deleteTask={deleteTask}
+        />
       </main>
     </>
   );
