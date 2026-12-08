@@ -16,15 +16,31 @@ function App() {
   const [currentPage, setCurrentPage] = useState(1);
   const tasksPerPage = 5;
 
-  const addTask = (title) => {
+  
+const addTask = (title) => {
+  const normalizedTitle = title.trim().toLowerCase();
+
+  const isDuplicate = tasks.some(
+      (task) =>
+        !task.completed &&
+        task.title.trim().toLowerCase() === normalizedTitle
+    );
+
+    if (isDuplicate) {
+      return false;
+    }
+
     const newTask = {
       id: crypto.randomUUID(),
-      title,
+      title: title.trim(),
       completed: false,
     };
 
     setTasks((previousTasks) => [...previousTasks, newTask]);
+
+    return true;
   };
+
 
   const toggleTask = (taskId) => {
     setTasks((previousTasks) =>
