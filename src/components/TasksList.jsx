@@ -1,6 +1,6 @@
 import "./TasksList.css";
 
-function TasksList({ tasks }) {
+function TasksList({ tasks, toggleTask }) {
   return (
     <section className="tasks-list">
       <h2>My Tasks</h2>
@@ -14,7 +14,7 @@ function TasksList({ tasks }) {
             <input
               type="checkbox"
               checked={task.completed}
-              readOnly
+              onChange={() => toggleTask(task.id)}
             />
 
             <p>{task.title}</p>

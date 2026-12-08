@@ -12,11 +12,21 @@ function App() {
   const addTask = (title) => {
     const newTask = {
       id: crypto.randomUUID(),
-        title,
+      title: title,
       completed: false,
     };
 
     setTasks((previousTasks) => [...previousTasks, newTask]);
+  };
+
+  const toggleTask = (taskId) => {
+    setTasks((previousTasks) =>
+      previousTasks.map((task) =>
+        task.id === taskId
+          ? { ...task, completed: !task.completed }
+          : task
+      )
+    );
   };
 
   return (
@@ -27,7 +37,7 @@ function App() {
         <TaskStats tasks={tasks} />
         <NewTask addTask={addTask} />
         <TaskFilters />
-        <TasksList tasks={tasks} />
+        <TasksList tasks={tasks} toggleTask={toggleTask} />
       </main>
     </>
   );
