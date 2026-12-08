@@ -83,6 +83,7 @@ function App() {
 
         <TasksList
           tasks={filteredTasks}
+          filter={filter}
           toggleTask={toggleTask}
           deleteTask={deleteTask}
         />

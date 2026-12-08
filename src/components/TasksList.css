@@ -134,6 +134,13 @@
   color: #FF3333;
 }
 
+.empty-message {
+  color: #AAB6C9;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 15px;
+}
+
 @media (max-width: 1024px) {
   .tasks-list {
     width: 85%;
