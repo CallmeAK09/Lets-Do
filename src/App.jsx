@@ -29,6 +29,12 @@ function App() {
     );
   };
 
+  const deleteTask = (taskId) => {
+    setTasks((previousTasks) =>
+      previousTasks.filter((task) => task.id !== taskId)
+    );
+  };
+
   return (
     <>
       <Header />
@@ -37,7 +43,7 @@ function App() {
         <TaskStats tasks={tasks} />
         <NewTask addTask={addTask} />
         <TaskFilters />
-        <TasksList tasks={tasks} toggleTask={toggleTask} />
+        <TasksList tasks={tasks} toggleTask={toggleTask} deleteTask={deleteTask} />
       </main>
     </>
   );

@@ -1,6 +1,6 @@
 import "./TasksList.css";
 
-function TasksList({ tasks, toggleTask }) {
+function TasksList({ tasks, toggleTask, deleteTask }) {
   return (
     <section className="tasks-list">
       <h2>My Tasks</h2>
@@ -19,7 +19,7 @@ function TasksList({ tasks, toggleTask }) {
 
             <p>{task.title}</p>
 
-            <button type="button" className="delete-btn">
+            <button type="button" className="delete-btn" onClick={() => deleteTask(task.id)}>
               <span className="delete-icon">&#128465;</span>
               Delete
             </button>
