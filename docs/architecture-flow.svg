@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="100%" role="img" aria-label="Let's DO component architecture and state flow">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1320" />
+      <stop offset="100%" stop-color="#101827" />
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="320" rx="16" fill="url(#archBg)" stroke="#243B60" stroke-width="1.5" />
+
+  <!-- Connecting lines -->
+  <g stroke="#243B60" stroke-width="2" fill="none">
+    <path d="M 480 96 L 480 130" />
+    <path d="M 105 130 L 855 130" />
+    <path d="M 105 130 L 105 168" />
+    <path d="M 255 130 L 255 168" />
+    <path d="M 405 130 L 405 168" />
+    <path d="M 555 130 L 555 168" />
+    <path d="M 705 130 L 705 168" />
+    <path d="M 855 130 L 855 168" />
+  </g>
+
+  <!-- Animated data pulse dots -->
+  <circle r="4" fill="#168BFF">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 480 96 L 480 130 L 255 130 L 255 168" />
+  </circle>
+  <circle r="4" fill="#16C765">
+    <animateMotion dur="2.6s" begin="0.4s" repeatCount="indefinite" path="M 480 96 L 480 130 L 705 130 L 705 168" />
+  </circle>
+  <circle r="4" fill="#45A5FF">
+    <animateMotion dur="2.6s" begin="0.8s" repeatCount="indefinite" path="M 480 96 L 480 130 L 855 130 L 855 168" />
+  </circle>
+
+  <!-- Root App.jsx + localStorage -->
+  <g transform="translate(275, 22)">
+    <rect x="0" y="0" width="410" height="74" rx="12" fill="#192A43" stroke="#168BFF" stroke-width="1.8" />
+    <text x="205" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">App.jsx (Central State &amp; Logic)</text>
+    <text x="205" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAB6C9">tasks • filter • currentPage • tasksPerPage = 5</text>
+    <text x="205" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#16C765">Synced with window.localStorage ("tasks")</text>
+  </g>
+
+  <!-- 6 Component Nodes -->
+  <g transform="translate(38, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#243B60" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Header</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Sticky Nav Bar</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Brand Logo</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#168BFF">Header.jsx</text>
+  </g>
+
+  <g transform="translate(188, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#16C765" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">TaskStats</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Total / Active</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Completed Count</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#16C765">TaskStats.jsx</text>
+  </g>
+
+  <g transform="translate(338, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#168BFF" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">NewTask</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Validation &amp; Clear</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Duplicate Check</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#168BFF">NewTask.jsx</text>
+  </g>
+
+  <g transform="translate(488, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#243B60" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">TaskFilters</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">All / Active</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Completed Tabs</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#168BFF">TaskFilters.jsx</text>
+  </g>
+
+  <g transform="translate(638, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#168BFF" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">TasksList</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Toggle &amp; Delete</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Scrollable List</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#168BFF">TasksList.jsx</text>
+  </g>
+
+  <g transform="translate(788, 168)">
+    <rect x="0" y="0" width="134" height="114" rx="10" fill="#192A43" stroke="#45A5FF" stroke-width="1.2" />
+    <text x="67" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Pagination</text>
+    <text x="67" y="50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">5 Tasks / Page</text>
+    <text x="67" y="68" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#AAB6C9">Ellipsis &amp; Nav</text>
+    <text x="67" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#45A5FF">Pagination.jsx</text>
+  </g>
+</svg>
+

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" role="img" aria-label="Let's DO interactive UI preview">
+  <defs>
+    <linearGradient id="appBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101827" />
+      <stop offset="100%" stop-color="#0B1F3A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Browser Window Frame -->
+  <rect x="0" y="0" width="960" height="540" rx="16" fill="url(#appBg)" stroke="#243B60" stroke-width="2" />
+
+  <!-- Sticky Header -->
+  <rect x="1" y="1" width="958" height="64" rx="15" fill="#000000" />
+  <rect x="1" y="45" width="958" height="20" fill="#000000" />
+  <g transform="translate(28, 15)">
+    <rect x="0" y="4" width="32" height="32" rx="8" fill="#192A43" stroke="#168BFF" stroke-width="3" />
+    <path d="M 9 20 L 14 25 L 24 14" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="44" y="21" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">
+      Let's <tspan fill="#168BFF">DO</tspan>
+    </text>
+    <text x="44" y="36" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#AAB6C9">
+      Plan it. Track it. Get it done.
+    </text>
+  </g>
+
+  <!-- Centered 75% Dashboard Container -->
+  <g transform="translate(120, 82)">
+    <!-- My Stats -->
+    <text x="4" y="16" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">My Stats</text>
+
+    <!-- 3 Stat Cards -->
+    <g transform="translate(0, 26)">
+      <rect x="0" y="0" width="228" height="72" rx="12" fill="#192A43" stroke="#243B60" stroke-width="1.2" />
+      <text x="114" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">12</text>
+      <text x="114" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAB6C9">Total Tasks</text>
+
+      <rect x="246" y="0" width="228" height="72" rx="12" fill="#192A43" stroke="#168BFF" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite" />
+      </rect>
+      <text x="360" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#168BFF">8</text>
+      <text x="360" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAB6C9">Active Tasks</text>
+
+      <rect x="492" y="0" width="228" height="72" rx="12" fill="#192A43" stroke="#16C765" stroke-width="1.2" />
+      <text x="606" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#16C765">4</text>
+      <text x="606" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#AAB6C9">Completed Tasks</text>
+    </g>
+
+    <!-- NewTask Form -->
+    <g transform="translate(0, 118)">
+      <rect x="0" y="0" width="582" height="44" rx="8" fill="#192A43" stroke="#168BFF" stroke-width="1.2" />
+      <text x="16" y="27" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#AAB6C9">What needs to get done?</text>
+      <rect x="178" y="13" width="2" height="18" fill="#168BFF">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+      </rect>
+      <rect x="594" y="0" width="126" height="44" rx="8" fill="#168BFF" />
+      <text x="657" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">+ Add Task</text>
+    </g>
+
+    <!-- TaskFilters -->
+    <g transform="translate(0, 182)">
+      <text x="0" y="12" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Filter Tasks</text>
+      <g transform="translate(0, 22)">
+        <rect x="0" y="0" width="64" height="32" rx="7" fill="#168BFF" />
+        <text x="32" y="21" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">All</text>
+
+        <rect x="74" y="0" width="76" height="32" rx="7" fill="#192A43" stroke="#243B60" stroke-width="1" />
+        <text x="112" y="21" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#AAB6C9">Active</text>
+
+        <rect x="160" y="0" width="102" height="32" rx="7" fill="#192A43" stroke="#243B60" stroke-width="1" />
+        <text x="211" y="21" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#AAB6C9">Completed</text>
+      </g>
+    </g>
+
+    <!-- TasksList -->
+    <g transform="translate(0, 252)">
+      <text x="0" y="12" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">My Tasks</text>
+
+      <!-- Custom Scrollbar Track & Thumb -->
+      <rect x="712" y="24" width="6" height="128" rx="3" fill="#192A43" />
+      <rect x="712" y="24" width="6" height="58" rx="3" fill="#243B60">
+        <animate attributeName="y" values="24;72;24" dur="4.5s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Task 1 (Animated check cycle) -->
+      <g transform="translate(0, 24)">
+        <rect x="0" y="0" width="702" height="38" rx="8" fill="#192A43" stroke="#168BFF" stroke-width="1" />
+        <rect x="14" y="11" width="16" height="16" rx="4" fill="none" stroke="#168BFF" stroke-width="2" />
+        <text x="42" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF">Learn React fundamentals</text>
+        <text x="684" y="24" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FF6B6B">Delete</text>
+      </g>
+
+      <!-- Task 2 (Completed) -->
+      <g transform="translate(0, 68)">
+        <rect x="0" y="0" width="702" height="38" rx="8" fill="#192A43" stroke="#243B60" stroke-width="1" />
+        <rect x="14" y="11" width="16" height="16" rx="4" fill="#168BFF" />
+        <path d="M 18 19 L 21 22 L 26 16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="42" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#AAB6C9" text-decoration="line-through">Complete HTML and CSS</text>
+        <text x="684" y="24" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FF6B6B">Delete</text>
+      </g>
+
+      <!-- Task 3 (Active with animated highlight) -->
+      <g transform="translate(0, 112)">
+        <rect x="0" y="0" width="702" height="38" rx="8" fill="#1C304D" stroke="#243B60" stroke-width="1">
+          <animate attributeName="stroke" values="#243B60;#168BFF;#243B60" dur="3s" repeatCount="indefinite" />
+        </rect>
+        <rect x="14" y="11" width="16" height="16" rx="4" fill="none" stroke="#168BFF" stroke-width="2" />
+        <text x="42" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF">Build a Todo application with pagination</text>
+        <text x="684" y="24" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FF6B6B">Delete</text>
+      </g>
+
+      <!-- Pagination bar -->
+      <g transform="translate(190, 162)" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">
+        <rect x="0" y="0" width="66" height="28" rx="6" fill="#192A43" stroke="#243B60" opacity="0.45" />
+        <text x="33" y="18" text-anchor="middle" fill="#FFFFFF" opacity="0.5">Prev</text>
+
+        <rect x="74" y="0" width="32" height="28" rx="6" fill="#168BFF" />
+        <text x="90" y="18" text-anchor="middle" fill="#FFFFFF">1</text>
+
+        <rect x="114" y="0" width="32" height="28" rx="6" fill="#192A43" stroke="#243B60" />
+        <text x="130" y="18" text-anchor="middle" fill="#FFFFFF">2</text>
+
+        <rect x="154" y="0" width="32" height="28" rx="6" fill="#192A43" stroke="#243B60" />
+        <text x="170" y="18" text-anchor="middle" fill="#FFFFFF">3</text>
+
+        <text x="198" y="18" text-anchor="middle" fill="#AAB6C9">...</text>
+
+        <rect x="210" y="0" width="32" height="28" rx="6" fill="#192A43" stroke="#243B60" />
+        <text x="226" y="18" text-anchor="middle" fill="#FFFFFF">4</text>
+
+        <rect x="250" y="0" width="58" height="28" rx="6" fill="#192A43" stroke="#243B60" />
+        <text x="279" y="18" text-anchor="middle" fill="#FFFFFF">Next</text>
+      </g>
+    </g>
+  </g>
+</svg>
+
