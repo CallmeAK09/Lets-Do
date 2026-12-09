@@ -14,13 +14,13 @@ function App() {
   const [tasks, setTasks] = useState([]);
   const [filter, setFilter] = useState("all");
   const [currentPage, setCurrentPage] = useState(1);
+
   const tasksPerPage = 5;
 
-  
-const addTask = (title) => {
-  const normalizedTitle = title.trim().toLowerCase();
+  const addTask = (title) => {
+    const normalizedTitle = title.trim().toLowerCase();
 
-  const isDuplicate = tasks.some(
+    const isDuplicate = tasks.some(
       (task) =>
         !task.completed &&
         task.title.trim().toLowerCase() === normalizedTitle
@@ -40,7 +40,6 @@ const addTask = (title) => {
 
     return true;
   };
-
 
   const toggleTask = (taskId) => {
     setTasks((previousTasks) =>
@@ -86,6 +85,9 @@ const addTask = (title) => {
     filteredTasks.length / tasksPerPage
   );
 
+  const showPagination =
+    filter !== "completed" && totalPages > 0;
+
   const startIndex = (currentPage - 1) * tasksPerPage;
 
   const paginatedTasks = filteredTasks.slice(
@@ -94,8 +96,8 @@ const addTask = (title) => {
   );
 
   useEffect(() => {
-    if (currentPage > totalPages && totalPages > 0) {
-      setCurrentPage(totalPages);
+    if (currentPage > totalPages) {
+      setCurrentPage(Math.max(1, totalPages));
     }
   }, [currentPage, totalPages]);
 
@@ -127,11 +129,13 @@ const addTask = (title) => {
           deleteTask={deleteTask}
         />
 
-        <Pagination
-          currentPage={currentPage}
-          totalPages={totalPages}
-          setCurrentPage={setCurrentPage}
-        />
+        {showPagination && (
+          <Pagination
+            currentPage={currentPage}
+            totalPages={totalPages}
+            setCurrentPage={setCurrentPage}
+          />
+        )}
       </main>
     </>
   );
